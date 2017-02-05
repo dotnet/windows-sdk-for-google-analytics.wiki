@@ -47,10 +47,10 @@ Through out this journey, keep in mind that Google has ample [documentation](htt
 When reading the docs, consider our object model is most similar to the [Android SDK](https://developers.google.com/analytics/devguides/collection/protocol/), and we use the [measurement protocol](https://developers.google.com/analytics/devguides/collection/protocol/). 
 
 
-##Interactions 
+#Interactions 
 The measurement protocol supports the following hit types: 'pageview', 'screenview', 'event', 'transaction', 'item', 'social', 'exception', 'timing'.
 
-### Tracking Screen Views
+## Tracking Screen Views
 Screens in Google Analytics represent content users are viewing within your app. The equivalent concept in web analytics is a pageview. Measuring screen views allows you to see which content is being viewed most by your users, and how are they are navigating between different pieces of content.
 
 A screen view consists of a single string field that will be used as the screen name in your Google Analytics reports.
@@ -80,7 +80,7 @@ tracker.Send(HitBuilder.CreateScreenView().Build());
 
 ``` 
 
-### Tracking Events 
+## Tracking Events 
 Events are a useful way to collect data about a user's interaction with interactive components of your app, like button presses or the use of a particular item in a game.
 
 An event consists of four fields that you can use to describe a user's interaction with your app content:
@@ -94,7 +94,7 @@ Here is how you build a custom event hit:
 tracker.Send(HitBuilder.CreateCustomEvent("ui", "click", "age_button", 7).Build());
 ``` 
 
-### Tracking Social Interactions 
+## Tracking Social Interactions 
 Social interaction measurement allows you to measure a user's interactions with various social network sharing and recommendation widgets embedded in your app.
 
 A social hit includes the following fields:
@@ -107,7 +107,7 @@ Here is how to send a social interaction:
 tracker.Send(HitBuilder.CreateSocialInteraction("twitter", "follow", "@jaimerodriguez").Build()); 
 ``` 
 
-### Tracking user timings 
+## Tracking user timings 
 Measuring user timings provides a native way to measure a period of time in Google Analytics. This can be useful to measure resource load times, for example.
 
 A timing consists of the following fields:
@@ -121,7 +121,7 @@ Here is how to send a social interaction:
 tracker.Send(HitBuilder.CreateSocialInteraction("twitter", "follow", "@jaimerodriguez").Build()); 
 ``` 
 
-### Tracking Enhanced Commerce 
+## Tracking Enhanced Commerce 
 Enhanced commerce enables the measurement of user interactions with products across the user's shopping experience, which include product impressions, product clicks, viewing product details, adding a product to a shopping cart, initiating the checkout process, transactions, and refunds. 
 
 Here is an example of a measurement for a user viewing a product impression: 
@@ -137,6 +137,8 @@ var hit = HitBuilder.CreateScreenView( "Search Results");
 hit.AddProduct(product);
 tracker.Send(hit.Build());
 ``` 
+Enhanced commerce can also track actions, and these two measurements can also be combined into a single hit. 
+To learn more all these, please refer to Google Analytics [enhanced commerce documentation](https://developers.google.com/analytics/devguides/collection/android/v4/enhanced-ecommerce)
 
 
 

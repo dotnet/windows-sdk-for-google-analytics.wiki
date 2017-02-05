@@ -66,20 +66,23 @@ There is two slightly different ways to send a screen view:
 //This sends a screenview on a page called "TransientDialog" 
  tracker.Send(HitBuilder.CreateScreenView("TransientDialog").Build());
 
-// if we were to send a custom event next, using the code below, it would not include the TransientDialog parameter 
+/* if we were to send a custom event next, using the code below, 
+it would not include the TransientDialog parameter as it applied only to the screenview hit*/ 
 // tracker.Send(HitBuilder.CreateCustomEvent("category", "action", "label", 0).Build());
 
 
 // Approach #2            
 tracker.ScreenName = "SharedUntilOverridden";            
-//This sends a screenview. In this case, the name is "SharedUntilOverridden.
+//This sends a screen view. In this case, the name is "SharedUntilOverridden".
 tracker.Send(HitBuilder.CreateScreenView().Build());
 
-/* The difference with this approach is that if we now send the same custom event as above, this time the event would still append the screen name parameter, since the Tracker has a ScreenName property value to send. */ 
+/* The difference with this approach is that if we now send the same custom event as above, 
+this time the event would still append the screen name parameter, since it is set in the Tracker.
+It is a good way to always send the context of the view you are in
+ */ 
 // tracker.Send(HitBuilder.CreateCustomEvent("category", "action", "label", 0).Build());
 
 ``` 
-
 ## Tracking Events 
 Events are a useful way to collect data about a user's interaction with interactive components of your app, like button presses or the use of a particular item in a game.
 
@@ -118,7 +121,8 @@ A timing consists of the following fields:
 
 Here is how to send a social interaction:
 ```csharp
-tracker.Send(HitBuilder.CreateSocialInteraction("twitter", "follow", "@jaimerodriguez").Build()); 
+var hit = HitBuilder.CreateSocialInteraction("twitter", "follow", "@jaimerodriguez"); 
+tracker.Send( hit.Build()); 
 ``` 
 
 ## Tracking Enhanced Commerce 

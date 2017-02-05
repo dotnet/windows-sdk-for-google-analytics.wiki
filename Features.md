@@ -28,10 +28,10 @@ AnalyticsManager.Current.AutoAppLifetimeMonitoring = true;
 AnalyticsManager.Current.BustCache = true;
 
 //After you have your defaults w/ Analytics Manager, 
-//Create a tracker var tracker = GoogleAnalytics.AnalyticsManager.Current.CreateTracker("<PropertyId>");
+//Create a tracker 
+var tracker = GoogleAnalytics.AnalyticsManager.Current.CreateTracker("<PropertyId>");
 //and start sending data.  
 tracker.Send(HitBuilder.CreateEvent("level", "completed", "level5", 32).Build());
  
-
-          
+    
 ```

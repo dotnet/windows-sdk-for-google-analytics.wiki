@@ -2,22 +2,14 @@
 
 At the highest level, here is how it works:  
 - Within our SDK, each measurement is sent to Google Analytics as a set of parameter value pairs. You can think of these as an instance of the _**Hit**_ class, which contains a collection of key-value pairs and a time-stamp to be sent as a measurement. 
-- This set of parameters is most often built using the _**HitBuilder**_ class. HitBuilder is a fluent API that provides convenient functions for building your parameters. For example, it is more convenient to send a screenview by calling
-  ```csharp 
-  HitBuilder.CreateScreenView ("Home").Build ();  
-  ```
-than it would be to build the collection manually like this:
+- This set of parameters is most often built using the _**HitBuilder**_ class. HitBuilder is a fluent API that provides convenient functions for building your parameters. Even with the simplest measure, like an event, it is more convenient to aggregate the date like this: 
 ```csharp 
-
+   var data = HitBuilder.CreateCustomEvent("level", "completed", "level5", 32).Build();
+```
+than it would be to build the collection manually, like this:
+```csharp 
+   Dictionary<string, object> hit = new Dictionary<string, object>();
+   hit.Add("t", "event"); hit.Add("ec", "level"); hit.Add("ea", "completed"); hit.Add("ev", 32); 
 ``` 
-
-- **_Tracker_** is the class you will use to send your measurements to the server. 
-Each tracker represents a Google Property, 
-
-Once you have added all the parameters you want to send with a measurement, you call HitBuilder's Build () method, and get the collection of value pairs, and send it to Google's servers using the _**Tracker **_class 
-Each measurement sent to 
-
-using HitBuilder 
-The following classes do most of the heavy lifting for our Google Analytics SDK:
-* **Tracker** sends the Hits (
-**AnalyticsManager** provides shared infrasctr
+- Once you have added all the key-value-pairs you want to send with a measurement you can call HitBuilder.Build() and get the parameters to send, you pass this set of parameters to the _**Send()**_ method in **_Tracker_** class and this Tracker dispatches it to the server.  
+- Tracker is the logical entity sending the data, but the underlying work to dispatch the request is done by the _**AnalyticsManager**_. 

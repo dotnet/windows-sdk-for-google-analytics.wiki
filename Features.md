@@ -79,3 +79,17 @@ tracker.Send(HitBuilder.CreateScreenView().Build());
 // tracker.Send(HitBuilder.CreateCustomEvent("category", "action", "label", 0).Build());
 
 ``` 
+
+### Tracking Events 
+Events are a useful way to collect data about a user's interaction with interactive components of your app, like button presses or the use of a particular item in a game.
+
+An event consists of four fields that you can use to describe a user's interaction with your app content:
+- Category  [string, required] 
+- Action    [string, required] 
+- Label     [string, optional]
+- Value     [long,   optional]  
+
+Here is how you build a custom event hit: 
+```
+tracker.Send(HitBuilder.CreateCustomEvent("ui", "click", "age_button", 7).Build());
+``` 

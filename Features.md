@@ -45,3 +45,37 @@ In a nutshell, that is how our object model works.  Let's now discuss the differ
 ## Google Analytics documentation 
 Through out this journey, keep in mind that Google has ample [documentation](https://developers.google.com/analytics/devguides/platform/)on all the features, the best practices, etc.  
 When reading the docs, consider our object model is most similar to the [Android SDK](https://developers.google.com/analytics/devguides/collection/protocol/), and we use the [measurement protocol](https://developers.google.com/analytics/devguides/collection/protocol/). 
+
+
+##Interactions 
+The measurement protocol supports the following hit types: 'pageview', 'screenview', 'event', 'transaction', 'item', 'social', 'exception', 'timing'.
+
+### Tracking Screen Views
+Screens in Google Analytics represent content users are viewing within your app. The equivalent concept in web analytics is a pageview. Measuring screen views allows you to see which content is being viewed most by your users, and how are they are navigating between different pieces of content.
+
+A screen view consists of a single string field that will be used as the screen name in your Google Analytics reports.
+
+Screen view data is used primarily in the following Google Analytics reports:
+- Screens report
+- Engagement Flow
+- Goal Flow
+
+There is two slightly different ways to send a screen view: 
+```csharp
+// Approach #1 
+//This sends a screenview on a page called "TransientDialog" 
+ tracker.Send(HitBuilder.CreateScreenView("TransientDialog").Build());
+
+// if we were to send a custom event next, using the code below, it would not include the TransientDialog parameter 
+// tracker.Send(HitBuilder.CreateCustomEvent("category", "action", "label", 0).Build());
+
+
+// Approach #2            
+tracker.ScreenName = "SharedUntilOverridden";            
+//This sends a screenview. In this case, the name is "SharedUntilOverridden.
+tracker.Send(HitBuilder.CreateScreenView().Build());
+
+/* The difference with this approach is that if we now send the same custom event as above, this time the event would still append the screen name parameter, since the Tracker has a ScreenName property value to send. */ 
+// tracker.Send(HitBuilder.CreateCustomEvent("category", "action", "label", 0).Build());
+
+``` 

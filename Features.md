@@ -40,5 +40,8 @@ var tracker = GoogleAnalytics.AnalyticsManager.Current.CreateTracker("<PropertyI
 ```
 - When sending all these measurement data, you also want to send information about the OS or hardware your app is running in, _**PlatformInfoProvider**_ takes care of this. You might not need to interact much with this class, but it is there supporting the AnalyticsManager. 
 
-In a nutshell, that is how our object model works.  Let's now discuss the diferent kinds of interactions, and some of the shared,higher level features in the SDK. 
+In a nutshell, that is how our object model works.  Let's now discuss the different kinds of interactions, and some of the shared,higher level features in the SDK.  
 
+## Google Analytics documentation 
+Through out this journey, keep in mind that Google has ample [documentation](https://developers.google.com/analytics/devguides/platform/)on all the features, the best practices, etc.  
+When reading the docs, consider our object model is most similar to the [Android SDK](https://developers.google.com/analytics/devguides/collection/protocol/), and we use the [measurement protocol](https://developers.google.com/analytics/devguides/collection/protocol/). 

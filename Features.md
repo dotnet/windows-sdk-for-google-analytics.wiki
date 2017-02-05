@@ -16,11 +16,14 @@ than it would be to build the collection manually, like this:
 
 - Tracker is the logical entity sending the data; but the underlying work to dispatch the request is done by the _**AnalyticsManager**_.  AnalyticsManager provides infrastructure to Trackers: it can handle system-wide configuration details, it also implements the proper dispatching of the data, and it also provides the events for tracking the status of each measurement sent event. Here is a canonical sample of using AnalyticsManager and Tracker. 
 ```csharp 
-//Configure common options
-//catch unhandled exceptions and send them to analytics server 
+//Below is an example of common configuration options exposed by AnalyticsManager
+
+//Automaticaly catch unhandled exceptions and send them to analytics server 
 AnalyticsManager.Current.ReportUncaughtExceptions = true; 
+
 //automatically handle suspend/resume (sends data on suspend) 
 AnalyticsManager.Current.AutoAppLifetimeMonitoring = true;
+
 // prevent http caching by appending a unique param every time. 
 AnalyticsManager.Current.BustCache = true;
 

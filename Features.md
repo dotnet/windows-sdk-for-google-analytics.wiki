@@ -66,8 +66,8 @@ There is two slightly different ways to send a screen view:
 //This sends a screenview on a page called "TransientDialog" 
  tracker.Send(HitBuilder.CreateScreenView("TransientDialog").Build());
 
-/* if we were to send a custom event next, using the code below, 
-it would not include the TransientDialog parameter as it applied only to the screenview hit*/ 
+/* if we were to send a custom event next, using the code below, it would 
+NOT include the TransientDialog parameter as it applied only to the screenview hit*/ 
 // tracker.Send(HitBuilder.CreateCustomEvent("category", "action", "label", 0).Build());
 
 

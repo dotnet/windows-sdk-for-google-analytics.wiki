@@ -32,7 +32,7 @@ Please read our [Getting Started ](./GettingStarted.md") page for detailed infor
 ##Useful links 
 - [Documentation] (documentation.md)
 - [Future roadmap page](roadmap.md)
-- [FAQs][faq.md] 
+- [FAQs](faq.md) 
 - [Learn about Google Analytics](https://developers.google.com/analytics/)
 
 ##About this SDK

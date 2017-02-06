@@ -6,7 +6,7 @@ At the highest level, here is how it works:
 ```csharp 
    var data = HitBuilder.CreateCustomEvent("level", "completed", "level5", 32).Build();
 ```
-than it would be to build the collection manually, like this:
+Compared to building the collection manually, like this:
 ```csharp 
    Dictionary<string, object> hit = new Dictionary<string, object>();
    hit.Add("t", "event");  //type of interaction  
@@ -152,4 +152,25 @@ Enhanced commerce can also track actions, and these two measurements can also be
 To learn more all these, please refer to Google Analytics [enhanced commerce documentation](https://developers.google.com/analytics/devguides/collection/android/v4/enhanced-ecommerce)
 
 ## Tracking Exceptions 
+Crash and exception measurement allows you to measure the number and types of handled and unhandled exceptions that occur in your app. An exception in Google Analytics consists of these fields: 
+- Description   [string, optional]
+- isFatal       [boolean, required] 
+
+With our SDK, you can report handled and unhandled exceptions.  For handled exceptions, just follow your logic and build a hit following the same patterns we have been using:
+```csharp
+try
+{
+    //do something here that throws 
+} catch ( Exception ex )
+{
+    tracker.Send(HitBuilder.CreateException(ex.Message, false).Build()); 
+}
+``` 
+To report unhandled exceptions (in C# and C++ projects)*, just set the ReportUncaughtExceptions in your instance of AnalyticsManager: 
+```csharp
+AnalyticsManager.Current.ReportUncaughtExceptions = true;
+``` 
+When an unhandled exception occurs, AnalyticsManager will catch it, fill the description field with the stacktrace and report it as fatal.  From there, it gets passed to your application's UnhandledException handlers. 
+
+Note: Unhandled exception tracking does not work in Javascript projects. Use manual exception reporting in this case. 
 

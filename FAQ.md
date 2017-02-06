@@ -19,6 +19,8 @@ We will ensure both SDKs are at parity -where appropriate- so it is fine to subm
 Configuration file (analytics.xml) support has been removed. AnalyticsManager still supports all the settings you could configure, but now you must do these explicitly from code. <br /> 
 The methods to create measurements (e.g. SendView, SendSocial, etc.) have been moved from Tracker class to a HitBuilder class. This mimics the Android SDK and allows us flexibility going forward.  <br/> 
 
+**Why are most of your docs written in C#?** 
+C# is easy to read for C++, Javascript and C# developers.  It is a good common ground. We have samples for each programming language, and our docs usually have similar code, so if you prefer to browse code in your language of preference, read the docs to understand the concept, and then refer to the samples for working code/syntax.  <br /> 
 
 ##Google Analytics related questions 
 **How does Google Analytics decide when to start/end a session?**  <br /> 

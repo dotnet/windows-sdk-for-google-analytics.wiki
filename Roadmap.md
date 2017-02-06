@@ -8,6 +8,8 @@ These are the features we are looking into now:
 Here are features we would love to gauge interest from: 
 - **Xamarin support for iOS & Android.** Though our Core library can be used for this today, we again need a PlatformInfoProvider, nuget packages and samples. 
 
-##Suggestions welcome. 
+
+
+##Suggestions welcome
 If the feature you want is missing, please file an issue and let us know.  
-We welcome all contributions. 
+If you are in a hurry, don't forget that we also take contributions :) 

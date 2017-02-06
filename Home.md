@@ -8,7 +8,7 @@ The SDK supports tracking for the following interaction types:
 - Actions (aka events)
 - Social 
 - Exceptions
-- E-commerce 
+- Enhanced commerce 
 - User Timing 
 - Custom dimensions & metrics 
  
@@ -30,8 +30,8 @@ This is our initial release.  Please see supported features above for list of ev
 - We tweaked the APIs so they mapped closer to the Google Analytics Android SDK. This way folks familiar with the API on other platform could more easily reuse their knowledge with our SDK. 
  
 
-
-##Useful links
+##Useful links 
+- [Documentation] (documentation.md)
 - [FAQ and future roadmap page](faq.md)
 - [Learn about Google Analytics](https://developers.google.com/analytics/)
 

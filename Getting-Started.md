@@ -128,7 +128,9 @@ Javascript
 tracker.send(GoogleAnalytics.HitBuilder.createTiming("pageload", "index.html", 10, "").build()); 
 ``` 
 
-##Further learning
-Most of the snippets above come from the samples in the repo. Explore the samples, set some breakpoints, and have fun.  
+##Next steps
+Most of the snippets above come from the samples in the repo. Explore the samples, set some breakpoints, and have fun. <br /> 
+You can also get more familiar with our SDK via our [documentation](
+https://github.com/dotnet/windows-sdk-for-google-analytics/wiki/Documentation); it is a very quick easy read.  <br /> 
 
-For further learning about all the measurements, checkout [Google's documentation](https://developers.google.com/analytics/devguides/collection/android/v4/) on all the measurements. The APIs should be similar and the concepts and parameters are the same. 
+For further learning about all the measurements, checkout [Google's documentation](https://developers.google.com/analytics/devguides/collection/android/v4/) on all the measurements. The APIs should be similar and the concepts and parameters are the same. <br /> 

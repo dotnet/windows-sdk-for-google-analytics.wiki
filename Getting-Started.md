@@ -52,7 +52,8 @@ AnalyticsManager platform specific infrastructure and global configuration for y
 C# 
 ```csharp 
 AnalyticsManager.Current.IsDebug = true; //use only for debugging, returns detailed info on hits sent to analytics servers
-AnalyticsManager.Current.DispatchPeriod = TimeSpan.Zero; ; //immediate mode, sends hits immediately AnalyticsManager.Current.ReportUncaughtExceptions = true; //catch unhandled exceptions and send the details
+AnalyticsManager.Current.DispatchPeriod = TimeSpan.Zero; //immediate mode, sends hits immediately
+AnalyticsManager.Current.ReportUncaughtExceptions = true; //catch unhandled exceptions and send the details
 AnalyticsManager.Current.AutoAppLifetimeMonitoring = true; //handle suspend/resume and empty hit batched hits on suspend
 ``` 
 

@@ -20,7 +20,7 @@ Configuration file (analytics.xml) support has been removed. AnalyticsManager st
 The methods to create measurements (e.g. SendView, SendSocial, etc.) have been moved from Tracker class to a HitBuilder class. This mimics the Android SDK and allows us flexibility going forward.  <br/> 
 
 
-##Google Analytics related questions: 
+##Google Analytics related questions 
 **How does Google Analytics decide when to start/end a session?**  <br /> 
 You can also refer to Google's documentation for [changing the default session timeout handling](https://support.google.com/analytics/answer/2795871?hl=en).  <br /> 
 

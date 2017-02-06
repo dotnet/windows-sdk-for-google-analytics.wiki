@@ -94,7 +94,7 @@ An event consists of four fields that you can use to describe a user's interacti
 - Value     [long,   optional]  
 
 Here is how you build a custom event hit: 
-```
+```csharp
 tracker.Send(HitBuilder.CreateCustomEvent("ui", "click", "age_button", 7).Build());
 ``` 
 

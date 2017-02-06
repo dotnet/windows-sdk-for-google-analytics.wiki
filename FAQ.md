@@ -22,7 +22,7 @@ The methods to create measurements (e.g. SendView, SendSocial, etc.) have been m
 
 ##Google Analytics related questions 
 **How does Google Analytics decide when to start/end a session?**  <br /> 
-You can also refer to Google's documentation for [changing the default session timeout handling](https://support.google.com/analytics/answer/2795871?hl=en).  <br /> 
+By default, Google Analytics will group hits that are received within 30 minutes of one another into the same session. This period is configurable at the property level. You can also [configure the session timeout period](https://support.google.com/analytics/answer/2795871?hl=en)  <br /> 
 
 **What are the limits and quotas for the SDK?**  <br /> 
 Please see  [Google's policy on quotas](https://developers.google.com/analytics/devguides/collection/protocol/v1/limits-quotas).  <br /> 

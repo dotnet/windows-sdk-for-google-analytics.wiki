@@ -31,7 +31,7 @@ Please read our [Getting Started ](./GettingStarted.md") page for detailed infor
  
 ##Useful links 
 - [SDK Documentation] (https://github.com/dotnet/windows-sdk-for-google-analytics/wiki/Documentation)
-- [Future roadmap page](https://github.com/dotnet/windows-sdk-for-google-analytics/wiki/FAQ/Roadmap)
+- [Future roadmap page](https://github.com/dotnet/windows-sdk-for-google-analytics/wiki/Roadmap)
 - [FAQs](https://github.com/dotnet/windows-sdk-for-google-analytics/wiki/FAQ) 
 - [Learn about Google Analytics](https://developers.google.com/analytics/)
 

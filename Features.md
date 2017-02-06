@@ -76,10 +76,11 @@ tracker.ScreenName = "SharedUntilOverridden";
 //This sends a screen view. In this case, the name is "SharedUntilOverridden".
 tracker.Send(HitBuilder.CreateScreenView().Build());
 
-/* The difference with this approach is that if we now send the same custom event as above, 
-this time the event would still append the screen name parameter, since it is set in the Tracker.
-It is a good way to always send the context of the view you are in
- */ 
+/* With this approach, the screen name comes from the Tracker.ScreenName property. 
+This time the screen name is 'SharedUntilOverridden'. 
+Where the difference lies is in the next possible Send, below. 
+Since ScreenName is still set in the Tracker, the event below would include it. 
+It is a good way to always send the context of the screen the user is in */ 
 // tracker.Send(HitBuilder.CreateCustomEvent("category", "action", "label", 0).Build());
 
 ``` 
@@ -107,7 +108,8 @@ A social hit includes the following fields:
 
 Here is how to send a social interaction:
 ```csharp
-tracker.Send(HitBuilder.CreateSocialInteraction("twitter", "follow", "@jaimerodriguez").Build()); 
+var hit = HitBuilder.CreateSocialInteraction("twitter", "follow", "@jaimerodriguez"); 
+tracker.Send( hit.Build()); 
 ``` 
 
 ## Tracking user timings 
@@ -115,15 +117,20 @@ Measuring user timings provides a native way to measure a period of time in Goog
 
 A timing consists of the following fields:
 - category   [string, required] 
-- value      [long,   required] 
+- value      [long,   required, see details below for time-scale] 
 - name       [string, required] 
 - label      [string, optional] 
 
-Here is how to send a social interaction:
+Here is how to send a user timing:
 ```csharp
-var hit = HitBuilder.CreateSocialInteraction("twitter", "follow", "@jaimerodriguez"); 
-tracker.Send( hit.Build()); 
+ TimeSpan ts = TimeSpan.FromSeconds(2.2);
+ tracker.Send(HitBuilder.CreateTiming("load", "MainPage", ts).Build()); 
 ``` 
+Note: The SDK uses [TimeSpan structure](https://msdn.microsoft.com/library/windows/apps/br225996).  
+For C#, this maps to System.TimeSpan, and should be seamless as you don't deal with Duration. 
+For C++, TimeSpan.Duration is measured in 100 nanosecond ticks, so 1 second is represented as 10000000. 
+For Javascript, timespan.duration is in milliseconds intervals, so 1 second is represented as {duration: 1000}. 
+This slight inconsistency comes from the platform, so we don't control it in the SDK. 
 
 ## Tracking Enhanced Commerce 
 Enhanced commerce enables the measurement of user interactions with products across the user's shopping experience, which include product impressions, product clicks, viewing product details, adding a product to a shopping cart, initiating the checkout process, transactions, and refunds. 

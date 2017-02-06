@@ -1,24 +1,27 @@
-
-### Roadmap
- 
+These are the most common questions we hear (or could guess in advance).  If your answer is not listed in our pages, let us know by [filing an issue](https://github.com/dotnet/windows-sdk-for-google-analytics/issues). 
 
 
-- **What's in the next release?**  
+###Roadmap 
+
+- **What's in the next release?**  Please refer to our [Roadmap](https://github.com/dotnet/windows-sdk-for-google-analytics/wiki/Roadmap).  
 
 - **When will the next release happen?**  
+For new features and enhancements, we expect to update SDKs every 4 to 6 weeks. <br /> 
+Bug fixes will be fixed ASAP and their severity will determine if a new nuget package is created. 
 
 
 ### FAQs about the SDK 
-
-
 - **Why is there a WinRT Nuget package and a C# one?**
+We want to support Windows Store apps for all platforms so felt we needed a C++ WinRT Component, but we also want contributions and want to support Windows desktop apps, and we felt that C# would be more approachable to these. 
+We will ensure both SDKs are at parity -where appropriate- so it is fine to submit a feature enhancement to one SDK and will port to the other. 
 
 - **I am moving from the older SDK in codeplex, what changes do I need to make?** 
+Configuration file (analytics.xml) support has been removed. AnalyticsManager still supports all the settings you could configure, but now you must do these explicitly from code. <br /> 
+
+The methods to create measurements (e.g. SendView, SendSocial, etc.) have been moved from Tracker class to a HitBuilder class. This mimics the Android SDK and allows us flexibility going forward. 
 
 
-
-### FAQs about the API and features  
-**Exceptions are getting truncated**
+### Google Analytics related questions: 
 
 **Session length** 
 

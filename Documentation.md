@@ -166,11 +166,11 @@ try
     tracker.Send(HitBuilder.CreateException(ex.Message, false).Build()); 
 }
 ``` 
-To report unhandled exceptions (in C# and C++ projects)*, just set the ReportUncaughtExceptions in your instance of AnalyticsManager: 
+To report unhandled exceptions (in C# and C++ projects), just set ReportUncaughtExceptions = true; in your instance of AnalyticsManager: 
 ```csharp
 AnalyticsManager.Current.ReportUncaughtExceptions = true;
 ``` 
 When an unhandled exception occurs, AnalyticsManager will catch it, fill the description field with the stacktrace and report it as fatal.  From there, it gets passed to your application's UnhandledException handlers. 
 
-Note: Unhandled exception tracking does not work in Javascript projects. Use manual exception reporting in this case. 
+Note: Automatic unhandled exception tracking does not work in Javascript projects. Use manual exception reporting in this case. 
 

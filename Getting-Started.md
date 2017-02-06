@@ -1,4 +1,3 @@
-#Getting Started with the Windows SDK for Google Analytics&trade; 
 
 ## Supported platforms
 The SDK can be used in any Windows 10 Universal App, including those running on Windows desktop, phone, Xbox One, and HoloLens. 

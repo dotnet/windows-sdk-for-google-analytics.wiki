@@ -20,7 +20,7 @@ The implementation supports:
  
 
 ## Getting Started 
-Please read our [Getting Started ](./GettingStarted.md") page for detailed information on pre-requisites, samples, and getting the nuget packages for the SDK.  
+Please read our [Getting Started ](https://github.com/dotnet/windows-sdk-for-google-analytics/wiki/Getting-Started) page for detailed information on pre-requisites, samples, and getting the nuget packages for the SDK.  
 
  
 ##Release notes/Update history:

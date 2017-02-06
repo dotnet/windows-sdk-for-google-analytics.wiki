@@ -128,8 +128,10 @@ Here is how to send a user timing:
 ``` 
 Note: The SDK uses [TimeSpan structure](https://msdn.microsoft.com/library/windows/apps/br225996).  
 For C#, this maps to System.TimeSpan, and should be seamless as you don't deal with Duration. 
-For C++, TimeSpan.Duration is measured in 100 nanosecond ticks, so 1 second is represented as 10000000. 
+For C++, TimeSpan.Duration is measured in 100 nanosecond ticks, so 1 second is represented as 10000000.
+
 For Javascript, timespan.duration is in milliseconds intervals, so 1 second is represented as {duration: 1000}. 
+
 This slight inconsistency comes from the platform, so we don't control it in the SDK. 
 
 ## Tracking Enhanced Commerce 

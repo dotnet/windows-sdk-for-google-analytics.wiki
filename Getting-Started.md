@@ -122,7 +122,7 @@ App.Tracker.Send(HitBuilder.CreateTiming("someaction", "loadtime", TimeSpan.From
 Javascript 
 ```javascript 
 //send a custom event 
- tracker.send(GoogleAnalytics.HitBuilder.createCustomEvent("test", "userclick", "", 0).build()); 
+tracker.send(GoogleAnalytics.HitBuilder.createCustomEvent("test", "userclick", "", 0).build()); 
 
 // send a timing
 tracker.send(GoogleAnalytics.HitBuilder.createTiming("pageload", "index.html", 10, "").build()); 

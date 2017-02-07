@@ -174,3 +174,9 @@ When an unhandled exception occurs, AnalyticsManager will catch it, fill the des
 
 Note: Automatic unhandled exception tracking does not work in Javascript projects. Use manual exception reporting in this case. 
 
+# Setting Sampling Rate
+You can enable client-side sampling to limit the number of hits sent to Google Analytics. If your app has a large number of users or otherwise sends a large volume of data to Google Analytics, enabling sampling will help ensure un-interrupted reporting.
+
+To limit the number of hits, set `SampleRate` in the `Tracker` object. 100 means no items should be excluded, 50 means half should be excluded, and 0 means all items should be excluded.
+
+**Note**: To avoid reporting inconsistencies, each of your app views (profiles) should contain data collected at the same sampling rate. If different versions of your app use different sampling rates, you'll need to configure [view (profile) filters](https://support.google.com/analytics/answer/1033162) using the app version dimension to keep the data from each version of your app separate.

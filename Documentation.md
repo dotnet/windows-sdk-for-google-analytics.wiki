@@ -197,5 +197,5 @@ tracker.Send(hit.Build());
 ```
 
 ##Debugging 
-AnalyticsManager has an _**isDebug **_ property that allows you to send your hits to the Measurement Protocol Validation Server. When you send the hits to the validation server, you get detailed responses that will tell you whether a hit was _**valid**_, and when it is invalid, you get a detailed _**parserMessage **_that helps you troubleshoot.  
-Our default samples use this, so look at setting isDebug = true and then listening to the _**HitSent**_, _**HitMalformed**_, and _**HitFailed**_ events to parse all the detailed responses. 
+AnalyticsManager has an _**isDebug **_ property that allows you to send your hits to the Measurement Protocol Validation Server. When you send the hits to the validation server, you get detailed responses that will tell you whether a hit was _**valid**_, and when it is invalid, you get a detailed _**parserMessage**_ that helps you troubleshoot.  
+Our default samples use this technique and shows you how to listen to AnalyticsManager _**HitSent**_, _**HitMalformed**_, and _**HitFailed**_ events to interpret all the responses. 

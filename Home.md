@@ -1,10 +1,11 @@
 #Windows SDK for Google Analytics&trade;
-The Windows SDK for Google Analytics makes it easy to connect your Universal Windows Apps to Google Analytics.  
-The SDK uses Google's [measurement protocol](https://developers.google.com/analytics/devguides/collection/protocol/) to send HTTP requests with user interaction data to Google's [Universal Analytics](https://support.google.com/analytics/answer/2790010) Services. 
+The Windows SDK for Google Analytics makes it easy to connect your Universal Windows Apps to Google Analytics Mobile App accounts.
+  
+The SDK uses Google's [measurement protocol](https://developers.google.com/analytics/devguides/collection/protocol/) to send HTTP requests with user interaction data to Google's [Universal Analytics](https://support.google.com/analytics/answer/2790010) Services.  The SDK also supports the [debug](https://developers.google.com/analytics/devguides/collection/protocol/v1/validating-hits) endpoint which will allow developers to validate their hits before sending them.
 
 The SDK supports tracking for the following interaction types:
 
-- Screen/Page Views 
+- ScreenViews
 - Actions (aka Events)
 - Social Interactions 
 - Exceptions

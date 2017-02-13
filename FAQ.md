@@ -23,11 +23,16 @@ The methods to create measurements (e.g. SendView, SendSocial, etc.) have been m
 C# is easy to read for C++, Javascript and C# developers.  It is a good common ground. We have samples for each programming language, and our docs usually have similar code, so if you prefer to browse code in your language of preference, read the docs to understand the concept, and then refer to the samples for working code/syntax.  <br /> 
 
 ##Google Analytics related questions 
-**How does Google Analytics decide when to start/end a session?**  <br /> 
-By default, Google Analytics will group hits that are received within 30 minutes of one another into the same session. This period is configurable at the property level. You can also [configure the session timeout period](https://support.google.com/analytics/answer/2795871?hl=en)  <br /> 
 
-**What are the limits and quotas for the SDK?**  <br /> 
-Please see  [Google's policy on quotas](https://developers.google.com/analytics/devguides/collection/protocol/v1/limits-quotas).  <br /> 
+**What are the terms of use for the SDK?** 
+You must follow [Google Analytics Terms of Use](https://www.google.com/analytics/terms/) when using this SDK to connect to the Google Analytics service.  <br />
+     
+
+**How does Google Analytics decide when to start/end a session?** 
+By default, Google Analytics will group hits that are received within 30 minutes of one another into the same session. This period is configurable at the property level. You can also [configure the session timeout period](https://support.google.com/analytics/answer/2795871?hl=en).<br /> 
+
+**What are the limits and quotas for the SDK?** 
+Please see  [Google's policy on quotas](https://developers.google.com/analytics/devguides/collection/protocol/v1/limits-quotas). <br /> 
 
 
 

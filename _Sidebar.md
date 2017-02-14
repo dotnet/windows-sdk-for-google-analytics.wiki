@@ -7,4 +7,6 @@
 Protocol---SDK---User-ID-Policy)
     * [Limits and Quotas](https://developers.google.com/analytics/devguides/collection/protocol/v1/limits-quotas) 
 - [RoadMap](https://github.com/dotnet/windows-sdk-for-google-analytics/wiki/Roadmap)
+- Support
+    * [ChangeLog](https://github.com/dotnet/windows-sdk-for-google-analytics/wiki/ChangeLog)
 

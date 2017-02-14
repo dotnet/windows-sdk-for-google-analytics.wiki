@@ -1,8 +1,10 @@
-- [Home](https://github.com/dotnet/windows-sdk-for-google-analytics/wiki)
-- Getting Started
+- [Overview](https://github.com/dotnet/windows-sdk-for-google-analytics/wiki)
+- [Getting Started](https://github.com/dotnet/windows-sdk-for-google-analytics/wiki/Getting-Started)
 - [Documentation](https://github.com/dotnet/windows-sdk-for-google-analytics/wiki/Documentation)
-⋅⋅- [FAQ](https://github.com/dotnet/windows-sdk-for-google-analytics/wiki/FAQ)
-- Google Analytics Links
-⋅⋅- [Measurement Protocol SDK User ID Policy](https://github.com/dotnet/windows-sdk-for-google-analytics/wiki/Measurement-Protocol---SDK---User-ID-Policy)
+    * [FAQ](https://github.com/dotnet/windows-sdk-for-google-analytics/wiki/FAQ)
+- Resources
+    * [Measurement Protocol SDK User ID Policy](https://github.com/dotnet/windows-sdk-for-google-analytics/wiki/Measurement-
+Protocol---SDK---User-ID-Policy)
+    * [Limits and Quotas](https://developers.google.com/analytics/devguides/collection/protocol/v1/limits-quotas) 
 - [RoadMap](https://github.com/dotnet/windows-sdk-for-google-analytics/wiki/Roadmap)
 

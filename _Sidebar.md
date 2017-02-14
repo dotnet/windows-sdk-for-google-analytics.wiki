@@ -1,4 +1,4 @@
-- [Overview](https://github.com/dotnet/windows-sdk-for-google-analytics/wiki)
+- [Overview](https://github.com/dotnet/windows-sdk-for-google-analytics/wiki/OverView)
 - [Getting Started](https://github.com/dotnet/windows-sdk-for-google-analytics/wiki/Getting-Started)
 - [Documentation](https://github.com/dotnet/windows-sdk-for-google-analytics/wiki/Documentation)
     * [FAQ](https://github.com/dotnet/windows-sdk-for-google-analytics/wiki/FAQ)
